@@ -100,7 +100,7 @@ These cards are generated from my public GitHub activity and may take a little t
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mallesh-5577&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile summary and public contribution statistics for Mallesh Mudavath" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mallesh-5577&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used programming languages in Mallesh Mudavath's public GitHub repositories" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mallesh-5577&layout=compact&langs_count=8&hide=c%2B%2B&custom_title=Python%20Focus&theme=tokyonight&hide_border=true" alt="Python-focused most-used programming languages in Mallesh Mudavath's public GitHub repositories" height="170" />
 </p>
 
 <p align="center">
