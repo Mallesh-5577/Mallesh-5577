@@ -72,7 +72,6 @@ An inventory tracking application for managing product records, monitoring expir
 A web application that classifies text as AI-generated or human-written using a RoBERTa-based classifier. The FastAPI backend works with a responsive frontend to process text and display prediction confidence; longer inputs are chunked, with result visualization, progress indicators, and error handling.
 
 **Built with:** Python · FastAPI · RoBERTa  
-*The resume does not provide a public repository or demo link for this project.*
 
 ## Experience
 
@@ -119,7 +118,7 @@ Telugu (Native) · English (Intermediate) · Hindi (Basic)
 ## Connect
 
 - **Email:** [malleshmudavath449@gmail.com](mailto:malleshmudavath449@gmail.com)
-- **Phone:** [+91 89772 5147](tel:+91897725147)
+- **Phone:** [+91 89772 59147](tel:+91897725147)
 - **Portfolio:** [mallesh-portfolio-1522.vercel.app](https://mallesh-portfolio-1522.vercel.app)
 - **GitHub:** [@Mallesh-5577](https://github.com/Mallesh-5577)
 
