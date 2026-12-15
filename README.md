@@ -94,22 +94,7 @@ AI Workshop Certificate (2025) · Full Stack Developer Certificate (2025) · Sum
 
 My resume reflects practical work in responsive frontend development, Python backend and REST API integration, SQL-backed CRUD applications, and AI/ML text classification. My stated career goal is an entry-level Python Full Stack Developer or Software Developer role.
 
-## GitHub Activity
 
-These cards are generated from my public GitHub activity and may take a little time to load.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mallesh-5577&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile summary and public contribution statistics for Mallesh Mudavath" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mallesh-5577&layout=compact&langs_count=8&hide=c%2B%2B&custom_title=Python%20Focus&theme=tokyonight&hide_border=true" alt="Python-focused most-used programming languages in Mallesh Mudavath's public GitHub repositories" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mallesh-5577&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for Mallesh Mudavath" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mallesh-5577&bg_color=0d1117&color=67e8f9&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph for Mallesh Mudavath" width="100%" />
-</p>
 
 ## Languages
 
